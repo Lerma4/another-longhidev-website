@@ -39,7 +39,7 @@ Open. No unique positioning claim has been confirmed.
 
 - The definitive high-resolution logo was supplied as `/Users/lorenzolonghi/Downloads/logo definitivo 1 (1).png`; a transparent, compact copy exists in `public/images/longhidev-logo.png`.
 - Wispr Flow and Phosphor Icons were supplied as visual references for the next direction.
-- No client case studies, testimonials, metrics, or product screenshots have been supplied. Demo project content will be marked as conceptual.
+- The 360 Drone card uses original parcel artwork with a desktop homepage preview. The case-study hero uses the mobile homepage; its gallery includes the desktop flight-evaluation page and a redacted Shopify Hydrogen dashboard, for four local screenshots in total. Spazio Forma and Ordine remain concept cards; the legacy Filo hero film is unchanged.
 
 ## Product Principles
 
@@ -47,3 +47,4 @@ Open. No unique positioning claim has been confirmed.
 - Let visual work demonstrate the offer.
 - Make the contact action easy to find.
 - Keep motion subordinate to reading and navigation.
+- Do not expose private Shopify admin or Oxygen links in project HTML; redact dashboard evidence.

@@ -18,19 +18,19 @@ const { project } = Astro.props;
 		<meta name="theme-color" content="#f7f7f4" />
 		<meta name="description" content={project.caseStudy.description} />
 		<link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
-		<title>{project.name} — {project.service}, concept · LonghiDev</title>
+		<title>{project.name} — {project.service} {project.caseStudy.platform} · LonghiDev</title>
 	</head>
 	<body>
 		<a class="skip-link" href="#progetto">Vai al progetto</a>
-		<a class="back-link" href="/#portfolio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Tutti i progetti</span></a>
+		<a class="back-link" href="/#portfolio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Torna al portfolio</span></a>
 		<ContactButton href="/#contatto" />
 		<main id="progetto">
 			<ProjectHero project={project} />
 			<ProjectStory project={project} />
 			<ProjectGallery project={project} />
 			<section class="project-closing" aria-labelledby="closing-title">
-				<h2 id="closing-title">Diamo forma<br />alla tua idea.</h2>
-				<div><p>Da un concept a qualcosa che puoi usare.<br />Raccontami cosa vorresti costruire.</p><a class="contact-link" href="/#contatto">Parliamo del tuo progetto</a><a class="return-link" href="/#portfolio">Torna a tutti i progetti</a></div>
+				<h2 id="closing-title">Cosa costruiamo?</h2>
+				<div><a class="contact-link" href="/#contatto">Parliamo del tuo progetto</a><a class="return-link" href="/#portfolio">Torna ai progetti</a></div>
 			</section>
 		</main>
 		<SiteFooter />
@@ -48,7 +48,6 @@ const { project } = Astro.props;
 	.contact-link:active{background:#3d0509;transform:scale(.98);transition-duration:100ms}
 	.project-closing{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:48px;padding:clamp(80px,10vw,160px) clamp(20px,4vw,64px)}
 	.project-closing h2{margin:0;color:var(--brand);font-size:clamp(36px,5.5vw,80px);font-weight:500;line-height:1.05;letter-spacing:-.04em}
-	.project-closing p{margin:0 0 28px;font-size:18px;line-height:1.6}
 	.return-link{display:block;width:fit-content;margin-top:20px;padding-block:8px;font-size:16px;color:var(--gray)}
 	@media(max-width:640px){
 		.back-link{top:16px;left:20px;gap:6px;font-size:14px}

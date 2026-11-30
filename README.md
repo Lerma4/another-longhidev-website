@@ -20,11 +20,11 @@ Built with Astro, TypeScript, `@hyperframes/player`, GSAP, and the self-hosted O
 
 ## Project pages
 
-Project cards and case studies share typed data in `src/data/projects.ts`. Only Filo currently has a detail page at `/progetti/filo/`.
+Project cards and case studies share typed data in `src/data/projects.ts`. 360 Drone has the published detail page at `/progetti/360-drone/`; Spazio Forma and Ordine are concept cards without detail pages. The old `/progetti/filo/` path is retained as a legacy redirect.
 
 To publish another case study, add its `caseStudy` content to the project entry. The dynamic route `src/pages/progetti/[slug].astro` prerenders published entries, links them from the portfolio, and includes them in the sitemap. No new page template is needed.
 
-`ProjectLayout.astro` assembles the shared `ProjectHero`, `ProjectStory`, and `ProjectGallery` components. `SiteFooter.astro` is shared with the home and legal pages. Images, copy, services, and metadata come from project data; keep demo projects clearly marked as concepts.
+`ProjectLayout.astro` assembles the shared `ProjectHero`, `ProjectStory`, and `ProjectGallery` components. `SiteFooter.astro` is shared with the home and legal pages. Images, copy, services, and metadata come from project data; Spazio Forma and Ordine remain clearly marked as concepts. The 360 Drone card has original parcel artwork and reveals the desktop homepage on hover. The case study opens with the mobile homepage, followed by the flight-evaluation page and the redacted Shopify Hydrogen dashboard.
 
 ## Contact intake
 

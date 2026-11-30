@@ -8,19 +8,18 @@ const { project } = Astro.props;
 		<dl>
 			<div><dt>Progetto</dt><dd>{project.name}</dd></div>
 			<div><dt>Ambito</dt><dd>{project.service}</dd></div>
-			<div><dt>Anno</dt><dd>{project.year}</dd></div>
+			<div><dt>Piattaforma</dt><dd>{project.caseStudy.platform}</dd></div>
 		</dl>
-		<p class="concept-note">Concept indipendente.<br />Non un lavoro per un cliente reale.</p>
 	</aside>
 	<div class="story-copy">
 		<section aria-labelledby="project-context">
-			<h2 id="project-context">Il contesto.</h2>
+			<h2 id="project-context">Prima del decollo.</h2>
 			{project.caseStudy.context.map((paragraph) => <p>{paragraph}</p>)}
 		</section>
 		<section aria-labelledby="project-solution">
-			<h2 id="project-solution">La soluzione.</h2>
+			<h2 id="project-solution">Dalla mappa al carrello.</h2>
 			{project.caseStudy.solution.map((paragraph) => <p>{paragraph}</p>)}
-			<ul aria-label="Attività del concept">{project.caseStudy.services.map((service) => <li>{service}</li>)}</ul>
+			<ul aria-label="Funzionalità del progetto">{project.caseStudy.services.map((service) => <li>{service}</li>)}</ul>
 		</section>
 	</div>
 </section>
@@ -30,7 +29,6 @@ const { project } = Astro.props;
 	dl{margin:0;display:grid;gap:28px}
 	dt{color:var(--gray)}
 	dd{margin:4px 0 0;font-size:20px}
-	.concept-note{max-width:28ch;margin:40px 0 0;color:var(--gray)}
 	.story-copy{max-width:760px}
 	.story-copy section+section{margin-top:64px}
 	h2{margin:0 0 28px;color:var(--brand);font-size:clamp(32px,4vw,54px);line-height:1.05;letter-spacing:-.04em;font-weight:500}
@@ -40,7 +38,6 @@ const { project } = Astro.props;
 		.project-story{grid-template-columns:1fr;gap:44px;padding-block:56px}
 		dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 		dd{font-size:18px;overflow-wrap:anywhere}
-		.concept-note{max-width:none;margin-top:20px}
 		.story-copy section+section{margin-top:44px}
 		h2{margin-bottom:20px}
 	}

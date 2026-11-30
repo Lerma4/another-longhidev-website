@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125">
+  <defs>
+    <linearGradient id="desk" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e4d3cf"/><stop offset="1" stop-color="#c4a6a3"/></linearGradient>
+    <linearGradient id="card" x2=".7" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e1bd91"/><stop offset="1" stop-color="#bc8e5d"/></linearGradient>
+    <linearGradient id="mailer" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e3ded0"/><stop offset="1" stop-color="#bdbbb0"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%" color-interpolation-filters="sRGB"><feDropShadow dx="27" dy="34" stdDeviation="23" flood-color="#492b2a" flood-opacity=".35"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+    <pattern id="tape" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#fff2cc" stroke-opacity=".2" stroke-width=".6"/></pattern>
+  </defs>
+  <path fill="url(#desk)" d="M0 0h900v1125H0z"/>
+  <path fill="#ffefdf" opacity=".12" d="M-230 0h790L0 1000z"/>
+  <g transform="translate(550 125) rotate(13 140 115)" filter="url(#shadow)">
+    <rect x="4" y="12" width="285" height="235" rx="7" fill="#593236"/>
+    <rect width="285" height="232" rx="6" fill="#7d484c"/>
+    <path d="M1 185h283v46H1z" fill="#6f3e43"/>
+    <path d="M2 182h281" stroke="#d8a9a2" stroke-opacity=".55"/>
+    <path d="M26 26h233v130H26z" fill="none" stroke="#e1c7bf" stroke-opacity=".45"/>
+    <path d="M127 78h30v26h-30z M142 78v13m-15-8 15 8 15-8" fill="none" stroke="#f2dfd6" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(-41 768) rotate(17 183 124)" filter="url(#shadow)">
+    <rect width="366" height="248" rx="15" fill="url(#mailer)"/>
+    <path d="M7 10h352v30l-28 28H35L7 43z" fill="#ebe6d8"/>
+    <path d="M12 225h342M25 214h316M14 48l20 25h300l19-25" fill="none" stroke="#a7aca2" stroke-opacity=".8" stroke-width="2"/>
+    <rect x="202" y="113" width="118" height="70" rx="3" fill="#f2efe5"/>
+    <path d="M218 126h78m-78 9h42" stroke="#875f5a" stroke-width="3"/>
+    <path d="M218 151v20m5-20v20m4-20v20m7-20v20m4-20v20m8-20v20m7-20v20m4-20v20m8-20v20m4-20v20m6-20v20m6-20v20m7-20v20m5-20v20m6-20v20" stroke="#353d36" stroke-width="2"/>
+  </g>
+  <g transform="translate(145 290) rotate(-16 285 235)" filter="url(#shadow)">
+    <path d="M3 3h558l12 17v445l-13 21H17L2 471z" fill="#8a613f"/>
+    <path d="M562 7l12 13v445l-14 21v-20z" fill="#986d46"/>
+    <rect width="562" height="470" rx="8" fill="url(#card)"/>
+    <path d="M15 13h532v440H15z" fill="none" stroke="#f9daaa" stroke-opacity=".52" stroke-width="2"/>
+    <path d="M2 231h557" stroke="#8e6139" stroke-opacity=".5" stroke-width="3"/>
+    <path d="M244 0h82v470h-82z" fill="#9c6c42" opacity=".46"/>
+    <path d="M247 0h76v470h-76z" fill="url(#tape)"/>
+    <path d="M249 4v462m72-462v462" stroke="#f7dcac" stroke-opacity=".33"/>
+    <g transform="translate(307 123) rotate(4)">
+      <rect x="2" y="3" width="213" height="156" rx="5" fill="#946c45" opacity=".25"/>
+      <rect width="213" height="156" rx="4" fill="#f5f1e6"/>
+      <path d="M15 15h30v30H15z" fill="#6b0911"/>
+      <path d="M22 28h4l3 8h8l3-12H27m3 15h.1m6-.1h.1" fill="none" stroke="#f5f1e6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="55" y="35" font-size="15" letter-spacing="1" font-family="Arial, sans-serif" font-weight="700" fill="#6b0911">ECOMMERCE</text>
+      <path d="M15 58h182M15 92h182" stroke="#9aa8a1"/>
+      <path d="M16 69h83m-83 10h56m68-10h57m-42 10h42" stroke="#8f6b61" stroke-width="3"/>
+      <path d="M17 105v33m6-33v33m7-33v33m9-33v33m5-33v33m6-33v33m10-33v33m6-33v33m8-33v33m8-33v33m6-33v33m4-33v33m9-33v33m8-33v33m5-33v33m9-33v33m5-33v33m7-33v33m9-33v33m4-33v33m10-33v33m6-33v33m7-33v33m7-33v33m5-33v33m9-33v33m5-33v33" stroke="#313c35" stroke-width="2"/>
+    </g>
+    <g transform="translate(54 364)" fill="none" stroke="#735835" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".7"><path d="M2 38V4h42v34zM8 31h30M15 25V12m-4 4 4-4 4 4m11 9V12m-4 4 4-4 4 4"/></g>
+  </g>
+  <path d="M0 0h900v1125H0z" fill="#fff" filter="url(#grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+</svg>
