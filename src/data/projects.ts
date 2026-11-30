@@ -7,8 +7,10 @@ export interface ProjectImage {
 
 export interface CaseStudy {
 	description: string;
-	platform: string;
+	platform?: string;
+	contextTitle: string;
 	context: string[];
+	solutionTitle: string;
 	solution: string[];
 	services: string[];
 	showcase: ProjectImage & { caption: string };
@@ -27,7 +29,6 @@ export interface Project {
 	cover?: ProjectImage;
 	theme: string;
 	alt: string;
-	year: number;
 	caseStudy?: CaseStudy;
 }
 
@@ -36,13 +37,15 @@ export const projects: Project[] = [
 		slug: "360-drone", name: "360 Drone", field: "Servizi per chi vola con i droni.", service: "Ecommerce",
 		image: "/images/360-drone/home-mobile.webp", imageWidth: 460, imageHeight: 780, preview: "/images/360-drone/home-desktop.webp",
 		cover: { src: "/images/360-drone/ecommerce-cover.svg", alt: "Illustrazione di pacchi ed etichette di spedizione", width: 900, height: 1125 },
-		theme: "drone", alt: "Homepage di 360 Drone su mobile, con i pulsanti per verificare l’area di volo e parlare con un esperto", year: 2026,
+		theme: "drone", alt: "Homepage di 360 Drone su mobile, con i pulsanti per verificare l’area di volo e parlare con un esperto",
 		caseStudy: {
 			description: "360 Drone è un ecommerce Shopify Hydrogen per servizi legati alle operazioni con i droni. Esplora la homepage, la scheda del servizio e la dashboard Shopify.",
 			platform: "Shopify Hydrogen",
+			contextTitle: "Prima del decollo.",
 			context: [
 				"Si può volare qui? 360 Drone porta online un servizio che verifica le aree di volo in Italia e chiarisce quali regole e permessi si applicano."
 			],
+			solutionTitle: "Dalla mappa al carrello.",
 			solution: [
 				"Dalla homepage si arriva alla scheda del servizio. Si scelgono le zone da far verificare, si aggiungono i dettagli della missione e si vede il riepilogo prima del carrello."
 			],
@@ -64,14 +67,61 @@ export const projects: Project[] = [
 		}
 	},
 	{
-		slug: "spazio-forma", name: "Spazio Forma", field: "Una mostra, anche online.", service: "Sito web",
-		image: "/images/spazio-forma-mostra.jpg", imageWidth: 1122, imageHeight: 1402, preview: "/images/portfolio-forma.webp",
-		theme: "forma", alt: "Galleria d’arte del concept Spazio Forma", year: 2026
+		slug: "mg-architettura", name: "MG Architettura", field: "Uno studio, i suoi progetti.", service: "Sito web",
+		image: "/images/mg-architettura/home-mobile.webp", imageWidth: 430, imageHeight: 800, preview: "/images/mg-architettura/home-desktop.webp",
+		cover: { src: "/images/mg-architettura/architecture-cover.svg", alt: "Maquette di due pareti ad arco in tonalità calde", width: 900, height: 1125 },
+		theme: "architettura", alt: "Homepage mobile di MG Architettura con il monogramma dello studio e il menu",
+		caseStudy: {
+			description: "Il sito WordPress di MG Architettura, studio di Genova: dalla homepage alla galleria dei lavori e alle pagine dei servizi.",
+			platform: "WordPress",
+			contextTitle: "Lo studio e i suoi lavori.",
+			context: ["MG Architettura è lo studio genovese fondato da Marco Ghibaudo. Il sito presenta il team e raccoglie lavori per residenze, locali pubblici e impianti sportivi."],
+			solutionTitle: "Dalla homepage ai progetti.",
+			solution: ["La homepage mette in evidenza alcuni lavori. Nella galleria si possono filtrare i progetti per categoria; una sezione separata spiega i servizi dello studio."],
+			services: ["Sito WordPress", "Galleria filtrabile", "Pagine dei servizi"],
+			showcase: {
+				src: "/images/mg-architettura/progetti.webp", alt: "Pagina Progetti con filtri per categoria e fotografie dei lavori",
+				width: 1440, height: 900,
+				caption: "La galleria Progetti, con filtri per residenze, attività commerciali e altre tipologie di intervento."
+			},
+			detail: {
+				title: "I servizi, uno per uno.",
+				text: "Dalla progettazione alle pratiche catastali, ogni voce rimanda alla pagina del servizio.",
+				image: {
+					src: "/images/mg-architettura/servizi.webp", alt: "Pagina Servizi con l’elenco delle prestazioni dello studio",
+					width: 1440, height: 900,
+					caption: "La pagina Servizi dello studio su desktop."
+				}
+			}
+		}
 	},
 	{
-		slug: "ordine", name: "Ordine", field: "Gli ordini, a colpo d’occhio.", service: "Gestionale",
-		image: "/images/portfolio-ordine.webp", imageWidth: 1002, imageHeight: 490, preview: "/images/portfolio-ordine.webp",
-		theme: "ordine", alt: "Interfaccia dimostrativa del gestionale Ordine", year: 2026
+		slug: "convito", name: "Convito", field: "Ogni ospite, al suo posto.", service: "Gestionale",
+		image: "/images/convito/invitati-mobile.webp", imageWidth: 430, imageHeight: 748, preview: "/images/convito/invitati.webp",
+		cover: { src: "/images/convito/seating-cover.svg", alt: "Piantina stampata della sala e segnaposto color vinaccia", width: 900, height: 1125 },
+		theme: "convito", alt: "Vista mobile di Convito: conferme, tavoli ed esigenze alimentari nella lista invitati",
+		caseStudy: {
+			description: "Convito, gestionale per matrimoni: conferme degli invitati, esigenze alimentari e assegnazione dei posti ai tavoli.",
+			contextTitle: "Chi viene, chi deve ancora rispondere.",
+			context: ["Convito è pensato per chi organizza matrimoni. Prima di chiudere la lista per il ricevimento, chi organizza deve sapere quante persone hanno confermato, chi non partecipa e a chi manca ancora una risposta."],
+			solutionTitle: "La stessa lista, dalla cucina alla sala.",
+			solution: ["La scheda di ogni invitato riunisce conferma, esigenze alimentari e posto a sedere. Il riepilogo per la cucina distingue allergie, intolleranze e preferenze e mette in evidenza chi non ha ancora un tavolo.", "È previsto anche un sito personalizzato per il matrimonio."],
+			services: ["Conferme e rinunce", "Esigenze alimentari", "Tavoli e posti"],
+			showcase: {
+				src: "/images/convito/cucina.webp", alt: "Riepilogo cucina con nove segnalazioni e un’ospite senza tavolo",
+				width: 1280, height: 860,
+				caption: "Il riepilogo per la cucina mostra le esigenze degli ospiti confermati e, quando già assegnato, il loro tavolo."
+			},
+			detail: {
+				title: "Otto ospiti ancora da sistemare.",
+				text: "Nell’esempio, 104 persone hanno confermato e 96 hanno già un posto. La piantina mostra la capienza dei 12 tavoli, i posti liberi e i nomi degli ospiti del tavolo selezionato.",
+				image: {
+					src: "/images/convito/tavoli.webp", alt: "Piantina di dodici tavoli con posti liberi e assegnati, e lista dei sei ospiti al tavolo 06",
+					width: 1280, height: 860,
+					caption: "Piantina del ricevimento di Sofia e Matteo, con il tavolo 06 selezionato. Nomi e dati sono dimostrativi."
+				}
+			}
+		}
 	}
 ];
 

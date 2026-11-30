@@ -8,16 +8,16 @@ const { project } = Astro.props;
 		<dl>
 			<div><dt>Progetto</dt><dd>{project.name}</dd></div>
 			<div><dt>Ambito</dt><dd>{project.service}</dd></div>
-			<div><dt>Piattaforma</dt><dd>{project.caseStudy.platform}</dd></div>
+			{project.caseStudy.platform && <div><dt>Piattaforma</dt><dd>{project.caseStudy.platform}</dd></div>}
 		</dl>
 	</aside>
 	<div class="story-copy">
 		<section aria-labelledby="project-context">
-			<h2 id="project-context">Prima del decollo.</h2>
+			<h2 id="project-context">{project.caseStudy.contextTitle}</h2>
 			{project.caseStudy.context.map((paragraph) => <p>{paragraph}</p>)}
 		</section>
 		<section aria-labelledby="project-solution">
-			<h2 id="project-solution">Dalla mappa al carrello.</h2>
+			<h2 id="project-solution">{project.caseStudy.solutionTitle}</h2>
 			{project.caseStudy.solution.map((paragraph) => <p>{paragraph}</p>)}
 			<ul aria-label="Funzionalità del progetto">{project.caseStudy.services.map((service) => <li>{service}</li>)}</ul>
 		</section>

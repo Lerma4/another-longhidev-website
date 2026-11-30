@@ -14,10 +14,6 @@ async (page) => {
 		const offset = await card.locator('.portfolio-mask-path').evaluate(el => parseFloat(getComputedStyle(el).strokeDashoffset));
 		if (Math.abs(offset) > 1) throw new Error('Hover did not reveal the complete preview');
 	}
-	const url = page.url();
-	await cards.nth(1).click();
-	await cards.nth(1).blur();
-	if (page.url() !== url) throw new Error('Concept click must not navigate');
 	await cards.first().hover();
 	await page.waitForTimeout(1000);
 	await page.mouse.move(0, 0);
@@ -33,11 +29,19 @@ async (page) => {
 	await page.waitForURL('**/#portfolio');
 	for (const width of [320, 390, 768, 1440]) {
 		await page.setViewportSize({ width, height: 1000 });
-		if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) throw new Error(`Overflow at ${width}`);
+		if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) throw new Error(`Home overflow at ${width}`);
+		for (const [name, slug] of [['MG Architettura', 'mg-architettura'], ['Convito', 'convito']]) {
+			await page.getByRole('link', { name: `Scopri il progetto ${name}` }).click();
+			await page.waitForURL(`**/progetti/${slug}/`);
+			await page.getByRole('heading', { name }).waitFor();
+			if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) throw new Error(`${name} overflow at ${width}`);
+			await page.getByRole('link', { name: 'Torna al portfolio' }).click();
+			await page.waitForURL('**/#portfolio');
+		}
 	}
 	await page.emulateMedia({ reducedMotion: 'reduce' });
 	await page.waitForTimeout(100);
 	if (await page.locator('[data-hover-ready]').count()) throw new Error('Reduced motion must remove brush animation');
 	await page.emulateMedia({ reducedMotion: 'no-preference' });
-	return 'Passed: placement, all hover reveals, reversal, keyboard focus, concept click, case-study navigation, responsive widths and reduced motion';
+	return 'Passed: placement, all hover reveals, reversal, keyboard focus, project navigation, responsive widths and reduced motion';
 }

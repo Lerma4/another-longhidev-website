@@ -4,7 +4,7 @@
 
 **OWN-WORLD** — A digital studio in motion: the user's burgundy and charcoal identity, warm paper, editorial oversized lettering, pixel reveals, and tilted live interface windows inspired by Orange Horse.
 
-**STORY** — Italian businesses, professionals, and startups read the offer, see three clearly labeled concept interfaces for software, ecommerce, and websites, then reach a working local inquiry-demo form.
+**STORY** — Italian businesses, professionals, and startups read the offer, see one portfolio example each for software, ecommerce, and websites, then reach a working local inquiry-demo form.
 
 **FIRST VIEWPORT** — Brand navigation, a concise service promise and visible contact action share the burgundy field with one expressive, layered interface composition.
 

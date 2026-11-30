@@ -20,11 +20,11 @@ Built with Astro, TypeScript, `@hyperframes/player`, GSAP, and the self-hosted O
 
 ## Project pages
 
-Project cards and case studies share typed data in `src/data/projects.ts`. 360 Drone has the published detail page at `/progetti/360-drone/`; Spazio Forma and Ordine are concept cards without detail pages. The old `/progetti/filo/` path is retained as a legacy redirect.
+Project cards and case studies share typed data in `src/data/projects.ts`. 360 Drone and MG Architettura have detail pages at `/progetti/360-drone/` and `/progetti/mg-architettura/`; Convito is presented as a wedding management tool on its project page at `/progetti/convito/`. The old `/progetti/filo/` path is retained as a legacy redirect.
 
 To publish another case study, add its `caseStudy` content to the project entry. The dynamic route `src/pages/progetti/[slug].astro` prerenders published entries, links them from the portfolio, and includes them in the sitemap. No new page template is needed.
 
-`ProjectLayout.astro` assembles the shared `ProjectHero`, `ProjectStory`, and `ProjectGallery` components. `SiteFooter.astro` is shared with the home and legal pages. Images, copy, services, and metadata come from project data; Spazio Forma and Ordine remain clearly marked as concepts. The 360 Drone card has original parcel artwork and reveals the desktop homepage on hover. The case study opens with the mobile homepage, followed by the flight-evaluation page and the redacted Shopify Hydrogen dashboard.
+`ProjectLayout.astro` assembles the shared `ProjectHero`, `ProjectStory`, and `ProjectGallery` components. `SiteFooter.astro` is shared with the home and legal pages. Images, copy, services, and metadata come from project data. Both case-study cards have original covers, reveal the desktop homepages on hover, and open with the mobile homepages. 360 Drone follows with its flight-evaluation page and a redacted Shopify Hydrogen dashboard. MG Architettura follows with the public Progetti and Servizi pages from its WordPress site. Convito uses fabricated admin mockups from `scripts/convito-mockups.html` (`?view=guests|diet|plan`); the standalone source is not published as an app. Its guest-facing site is mentioned but not shown.
 
 ## Contact intake
 

@@ -5,9 +5,9 @@ const { project } = Astro.props;
 ---
 <header class="project-hero">
 	<div class="project-hero-copy">
-		<h1>{project.name}<span aria-hidden="true">.</span></h1>
+		<h1 class:list={[project.theme]}>{project.name}<span aria-hidden="true">.</span></h1>
 		<p class="project-tagline">{project.field}</p>
-		<p class="project-status">{project.service} · {project.caseStudy.platform}</p>
+		<p class="project-status">{[project.service, project.caseStudy.platform].filter(Boolean).join(" · ")}</p>
 	</div>
 	<div class="project-hero-media">
 		<img src={project.image} alt={project.alt} width={project.imageWidth} height={project.imageHeight} fetchpriority="high" />
@@ -17,6 +17,7 @@ const { project } = Astro.props;
 	.project-hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:620px;height:min(900px,100svh);background:var(--brand-tint)}
 	.project-hero-copy{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:clamp(24px,4vw,64px);color:var(--brand)}
 	h1{margin:0;font-size:clamp(64px,10vw,158px);font-weight:500;line-height:.95;letter-spacing:-.04em}
+	h1.architettura{font-size:clamp(36px,6.3vw,108px)}
 	.project-tagline{max-width:20ch;margin:24px 0 0;font-size:clamp(24px,2.5vw,36px);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
 	.project-status{margin:64px 0 0;font-size:16px;line-height:1.5}
 	.project-hero-media{display:grid;place-items:center;min-height:0;padding:176px clamp(28px,5vw,80px) clamp(28px,5vw,80px);background:var(--canvas)}
@@ -25,6 +26,7 @@ const { project } = Astro.props;
 		.project-hero{height:auto;min-height:0;grid-template-columns:1fr}
 		.project-hero-copy{padding:96px 20px 32px}
 		h1{font-size:clamp(54px,17vw,108px)}
+		h1.architettura{font-size:clamp(42px,11.5vw,72px)}
 		.project-tagline{max-width:none;margin-top:16px;font-size:24px}
 		.project-status{margin-top:28px}
 		.project-hero-media{padding:28px}

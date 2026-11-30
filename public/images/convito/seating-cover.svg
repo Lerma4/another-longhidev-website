@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125">
+  <defs>
+    <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#e4cfc7"/><stop offset="1" stop-color="#ad7f77"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fffbf0"/><stop offset="1" stop-color="#ede2d1"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="185%" height="190%"><feDropShadow dx="12" dy="25" stdDeviation="21" flood-color="#49282d" flood-opacity=".36"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <g id="table" stroke="#7c4852" fill="none"><circle r="24" stroke-width="1.7"/><circle r="35" stroke-width="6" stroke-dasharray="5 22.49"/></g>
+    <g id="pair" fill="none" stroke="currentColor" stroke-width="2"><circle cx="-10" r="14"/><circle cx="10" r="14"/><path d="M0-27v6m0 42v6"/></g>
+  </defs>
+  <path fill="url(#cloth)" d="M0 0h900v1125H0z"/>
+  <path opacity=".15" fill="#fff5e3" d="M0 169 900 8v207L0 372zm0 704 900-161v107L0 980z"/>
+  <g transform="translate(420 532) rotate(-13)">
+    <rect x="-260" y="-385" width="520" height="770" rx="2" fill="url(#paper)" filter="url(#shadow)"/>
+    <g fill="#673c45" text-anchor="middle">
+      <use href="#pair" y="-303" color="#75434f"/>
+      <text y="-230" font-family="Georgia,serif" font-size="55" letter-spacing="-2">Convito</text>
+      <text y="-192" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">PIANTINA DELLA SALA</text>
+      <path d="M-176-149h352M-176 270h352" fill="none" stroke="#b69b8a"/>
+      <rect x="-176" y="-121" width="352" height="350" fill="none" stroke="#b69b8a"/>
+      <path d="M-50-121v31h100v-31M-26 229v-11h52v11" fill="none" stroke="#b69b8a"/>
+      <use href="#table" x="-129" y="-38"/><use href="#table" x="-43" y="-38"/><use href="#table" x="43" y="-38"/><use href="#table" x="129" y="-38"/>
+      <use href="#table" x="-129" y="56"/><use href="#table" x="-43" y="56"/><use href="#table" x="43" y="56"/><use href="#table" x="129" y="56"/>
+      <use href="#table" x="-129" y="150"/><use href="#table" x="-43" y="150"/><use href="#table" x="43" y="150"/><use href="#table" x="129" y="150"/>
+      <g font-family="Arial,sans-serif" font-size="13"><text x="-129" y="-33">01</text><text x="-43" y="-33">02</text><text x="43" y="-33">03</text><text x="129" y="-33">04</text><text x="-129" y="61">05</text><text x="-43" y="61">06</text><text x="43" y="61">07</text><text x="129" y="61">08</text><text x="-129" y="155">09</text><text x="-43" y="155">10</text><text x="43" y="155">11</text><text x="129" y="155">12</text></g>
+      <text y="315" font-family="Georgia,serif" font-style="italic" font-size="29">Sofia e Matteo</text>
+    </g>
+  </g>
+  <g transform="translate(651 875) rotate(13)">
+    <rect x="-156" y="-78" width="312" height="156" rx="2" fill="#74434f" filter="url(#shadow)"/>
+    <path d="M-141-63h282v126h-282z" fill="none" stroke="#b98788"/>
+    <text y="-13" fill="#f2dedd" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">TAVOLO 06</text>
+    <text y="34" fill="#fff6e8" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-style="italic">Arianna</text>
+  </g>
+  <path filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply" d="M0 0h900v1125H0z"/>
+</svg>

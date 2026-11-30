@@ -18,7 +18,7 @@ const { project } = Astro.props;
 		<meta name="theme-color" content="#f7f7f4" />
 		<meta name="description" content={project.caseStudy.description} />
 		<link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
-		<title>{project.name} — {project.service} {project.caseStudy.platform} · LonghiDev</title>
+		<title>{project.name} — {[project.service, project.caseStudy.platform].filter(Boolean).join(" ")} · LonghiDev</title>
 	</head>
 	<body>
 		<a class="skip-link" href="#progetto">Vai al progetto</a>

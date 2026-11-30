@@ -4,14 +4,14 @@ interface Props { project: Project & { caseStudy: CaseStudy } }
 const { project } = Astro.props;
 const { showcase, detail } = project.caseStudy;
 ---
-<section class="project-gallery" aria-label="La vetrina e il pannello Shopify">
+<section class="project-gallery" aria-label="Schermate del progetto">
 	{[showcase, detail.image].map((image) => (
 		<figure>
 			{image === detail.image && <div class="project-detail"><h2>{detail.title}</h2><p>{detail.text}</p></div>}
 			<div class="showcase-ground">
 				<img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" />
 			</div>
-			<figcaption>{image.caption} <a href={image.src}>{image === detail.image ? "Ingrandisci la dashboard" : "Ingrandisci la scheda"}</a></figcaption>
+			<figcaption>{image.caption} <a href={image.src} aria-label={`Ingrandisci immagine: ${image.alt}`}>Ingrandisci immagine</a></figcaption>
 		</figure>
 	))}
 </section>
