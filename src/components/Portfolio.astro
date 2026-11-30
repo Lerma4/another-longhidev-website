@@ -6,7 +6,7 @@ const brush = "M 650 -180 C 570 -90, 20 20, 50 110 S 660 180, 550 310 S -50 360,
 <section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
 	<header class="portfolio-heading">
 		<h2 id="portfolio-title">Il lavoro, da vicino.</h2>
-		<p>Un assaggio del mio lavoro: un ecommerce, un sito e un gestionale.</p>
+		<p>Sono Lorenzo Longhi: progetto e sviluppo soluzioni digitali su misura per aziende e professionisti. Ecco alcuni dei miei lavori.</p>
 	</header>
 	<div class="portfolio-grid">
 		{projects.map((project, index) => (
@@ -31,7 +31,8 @@ const brush = "M 650 -180 C 570 -90, 20 20, 50 110 S 660 180, 550 310 S -50 360,
 				</div>
 				<figcaption>
 					<div class="portfolio-project-title"><h3 id={`project-title-${index}`}>{project.name}</h3><svg class="portfolio-arrow" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
-					<p id={`project-description-${index}`}>{project.service}</p>
+					<p class="portfolio-service">{project.service}</p>
+					<p class="portfolio-description" id={`project-description-${index}`}>{project.serviceDescription}</p>
 				</figcaption>
 				{project.caseStudy && <a class="portfolio-link" href={`/progetti/${project.slug}/`} aria-label={`Scopri il progetto ${project.name}`}></a>}
 			</figure>
@@ -65,7 +66,8 @@ const brush = "M 650 -180 C 570 -90, 20 20, 50 110 S 660 180, 550 310 S -50 360,
 	.portfolio-project-title{display:flex;align-items:center;justify-content:space-between;gap:16px}
 	.portfolio-project h3{margin:0;font-size:clamp(24px,2.5vw,34px);line-height:1.15;letter-spacing:-.035em;font-weight:500}
 	.portfolio-arrow{flex-shrink:0;transition:transform 240ms var(--portfolio-ease)}
-	.portfolio-project figcaption p{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:10px 0 0;font-size:16px;color:var(--gray);line-height:1.5}
+	.portfolio-project figcaption p{margin:10px 0 0;font-size:16px;color:var(--gray);line-height:1.5}
+	.portfolio-project figcaption .portfolio-description{max-width:34ch;color:var(--portfolio-ink)}
 	@media(hover:hover) and (pointer:fine){
 		.portfolio-project:hover .portfolio-cover{transform:scale(1.035)}
 		.portfolio-project:hover .portfolio-arrow{transform:rotate(-45deg)}

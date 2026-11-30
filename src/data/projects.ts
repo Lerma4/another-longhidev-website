@@ -22,6 +22,7 @@ export interface Project {
 	name: string;
 	field: string;
 	service: string;
+	serviceDescription: string;
 	image: string;
 	imageWidth: number;
 	imageHeight: number;
@@ -35,11 +36,12 @@ export interface Project {
 export const projects: Project[] = [
 	{
 		slug: "360-drone", name: "360 Drone", field: "Servizi per chi vola con i droni.", service: "Ecommerce",
+		serviceDescription: "Un ecommerce su misura per vendere i tuoi prodotti e servizi online.",
 		image: "/images/360-drone/home-mobile.webp", imageWidth: 460, imageHeight: 780, preview: "/images/360-drone/home-desktop.webp",
 		cover: { src: "/images/360-drone/ecommerce-cover.svg", alt: "Illustrazione di pacchi ed etichette di spedizione", width: 900, height: 1125 },
 		theme: "drone", alt: "Homepage di 360 Drone su mobile, con i pulsanti per verificare l’area di volo e parlare con un esperto",
 		caseStudy: {
-			description: "360 Drone è un ecommerce Shopify Hydrogen per servizi legati alle operazioni con i droni. Esplora la homepage, la scheda del servizio e la dashboard Shopify.",
+			description: "Scopri l’ecommerce Shopify Hydrogen di 360 Drone: dalla verifica delle aree di volo alla scelta delle zone, fino al carrello.",
 			platform: "Shopify Hydrogen",
 			contextTitle: "Prima del decollo.",
 			context: [
@@ -47,9 +49,10 @@ export const projects: Project[] = [
 			],
 			solutionTitle: "Dalla mappa al carrello.",
 			solution: [
+				"Ho progettato l’esperienza e l’interfaccia e sviluppato l’ecommerce, occupandomi del sito, dei prodotti e della configurazione dei metodi di pagamento.",
 				"Dalla homepage si arriva alla scheda del servizio. Si scelgono le zone da far verificare, si aggiungono i dettagli della missione e si vede il riepilogo prima del carrello."
 			],
-			services: ["Ecommerce headless", "Scheda servizio e varianti", "Carrello Shopify"],
+			services: ["UI e UX", "Sviluppo Shopify Hydrogen", "Prodotti e pagamenti"],
 			showcase: {
 				src: "/images/360-drone/storefront.webp", alt: "Scheda Valutazione zona di volo su desktop, con mappa D-Flight e selezione del numero di zone",
 				width: 1345, height: 830,
@@ -68,11 +71,12 @@ export const projects: Project[] = [
 	},
 	{
 		slug: "mg-architettura", name: "MG Architettura", field: "Uno studio, i suoi progetti.", service: "Sito web",
+		serviceDescription: "Un sito web per presentare la tua attività e mostrare i tuoi lavori.",
 		image: "/images/mg-architettura/home-mobile.webp", imageWidth: 430, imageHeight: 800, preview: "/images/mg-architettura/home-desktop.webp",
 		cover: { src: "/images/mg-architettura/architecture-cover.svg", alt: "Maquette di due pareti ad arco in tonalità calde", width: 900, height: 1125 },
 		theme: "architettura", alt: "Homepage mobile di MG Architettura con il monogramma dello studio e il menu",
 		caseStudy: {
-			description: "Il sito WordPress di MG Architettura, studio di Genova: dalla homepage alla galleria dei lavori e alle pagine dei servizi.",
+			description: "Il sito WordPress di MG Architettura, studio di Genova: scopri la galleria dei progetti, i filtri per categoria e le pagine dei servizi.",
 			platform: "WordPress",
 			contextTitle: "Lo studio e i suoi lavori.",
 			context: ["MG Architettura è lo studio genovese fondato da Marco Ghibaudo. Il sito presenta il team e raccoglie lavori per residenze, locali pubblici e impianti sportivi."],
@@ -97,13 +101,14 @@ export const projects: Project[] = [
 	},
 	{
 		slug: "convito", name: "Convito", field: "Ogni ospite, al suo posto.", service: "Gestionale",
+		serviceDescription: "Un gestionale su misura per organizzare le informazioni e il lavoro di ogni giorno.",
 		image: "/images/convito/invitati-mobile.webp", imageWidth: 430, imageHeight: 748, preview: "/images/convito/invitati.webp",
 		cover: { src: "/images/convito/seating-cover.svg", alt: "Piantina stampata della sala e segnaposto color vinaccia", width: 900, height: 1125 },
 		theme: "convito", alt: "Vista mobile di Convito: conferme, tavoli ed esigenze alimentari nella lista invitati",
 		caseStudy: {
-			description: "Convito, gestionale per matrimoni: conferme degli invitati, esigenze alimentari e assegnazione dei posti ai tavoli.",
+			description: "Scopri Convito, il gestionale per matrimoni che raccoglie le conferme degli invitati, le esigenze alimentari e i posti ai tavoli.",
 			contextTitle: "Chi viene, chi deve ancora rispondere.",
-			context: ["Convito è pensato per chi organizza matrimoni. Prima di chiudere la lista per il ricevimento, chi organizza deve sapere quante persone hanno confermato, chi non partecipa e a chi manca ancora una risposta."],
+			context: ["Convito è pensato per chi organizza matrimoni. Per chiudere la lista del ricevimento bisogna sapere chi ha confermato, chi non partecipa e chi deve ancora rispondere."],
 			solutionTitle: "La stessa lista, dalla cucina alla sala.",
 			solution: ["La scheda di ogni invitato riunisce conferma, esigenze alimentari e posto a sedere. Il riepilogo per la cucina distingue allergie, intolleranze e preferenze e mette in evidenza chi non ha ancora un tavolo.", "È previsto anche un sito personalizzato per il matrimonio."],
 			services: ["Conferme e rinunce", "Esigenze alimentari", "Tavoli e posti"],
